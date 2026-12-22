@@ -102,9 +102,9 @@ export const chapters = [
 export const projects = [
   {
     name: 'Catch Your Table',
-    what: 'A booking platform for courts, turfs and nets. Players see live availability and pay online, owners run their venues, and the database itself refuses a double booking.',
-    made: 'React, TypeScript, Express, PostgreSQL, Expo',
-    links: [['Open the site', 'https://catch-your-table.vercel.app'], ['Read the code', 'https://github.com/sankul-dev/catch-your-table']],
+    what: 'A booking platform for courts, turfs and nets. Players see live availability and pay online, owners run their venues, and the database itself refuses a double booking. The Android app does it from your phone: find a venue, hold a slot, pay, and get a QR code for your booking.',
+    made: 'React, TypeScript, Express, PostgreSQL, React Native with Expo',
+    links: [['Open the site', 'https://catch-your-table.vercel.app'], ['Get the Android app', 'https://github.com/sankul-dev/catch-your-table/releases/tag/app-latest'], ['Read the code', 'https://github.com/sankul-dev/catch-your-table']],
   },
   {
     name: 'Amazon review sentiment',
