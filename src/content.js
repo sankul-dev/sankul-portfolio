@@ -58,12 +58,18 @@ export const chapters = [
     id: 'work',
     nav: 'Work',
     title: 'I’ve worked with code, data and people',
-    body: ['I started with two internships during my final year. My first full job put me between the technology and the people trying to learn it.'],
+    body: ['I started with two internships while I was still at college. My first full job put me between the technology and the people trying to learn it.'],
     jobs: [
       {
-        place: 'PHN',
-        role: 'More than a year, until August 2026',
+        place: 'PHN Technology',
+        role: 'May 2025 to August 2026',
         did: 'Put together courses for people in tech who wanted to upskill, and advised them on what to learn. I also worked on dashboards and the learning portal, and picked up SQL.',
+      },
+      {
+        place: 'Ovaa Technologies',
+        role: 'Frontend Development Intern',
+        when: 'March to May 2024',
+        did: 'Built the React front end of a website for a breeders association.',
       },
       {
         place: 'SKF India',
@@ -71,14 +77,8 @@ export const chapters = [
         when: 'January to March 2024',
         did: 'Built dashboards in Power BI and Grafana, and worked on a website for the quality management system.',
       },
-      {
-        place: 'OVVA Technologies',
-        role: 'Software Engineer Intern',
-        when: 'December 2023 to February 2024',
-        did: 'Built the React front end of a website for a breeders association.',
-      },
     ],
-    missing: 'PHN start month, the battery recycling work, and one result you are proud of from each job',
+    missing: 'the battery recycling work, and one result you are proud of from each job',
   },
   {
     id: 'mtech',
@@ -86,7 +86,7 @@ export const chapters = [
     title: 'Why I went back for AI and Data Science',
     body: [
       'I left my job because I wanted to go deeper. I had the computer science degree. What I wanted next was to build things that are meaningful, with knowledge that is moving forward, and that pointed to AI and Data Science.',
-      'I’m now in the two-year, full-time M.Tech at G H Raisoni International Skill Tech University, Pune.',
+      'I’m now in the two-year, full-time M.Tech at G H Raisoni International Skill Tech University, Pune. Alongside it I’m working through 11 courses with Tutedude, and SQL is already done.',
       'My first semester produced two projects. CellSort AI, for Advances in AI, was guided by Dr Priyanka Singh and grades used battery cells. The other, for Prompt Engineering, reads a product review and tells you whether it is positive or negative.',
       'What CellSort taught me is that a model is only as good as how closely its training data matches the real world.',
     ],
