@@ -134,6 +134,7 @@ function App() {
           <div className="text">
             <h1>{hero.title}</h1>
             <p>{hero.body}</p>
+            <p><a className="resume" href="/Sankul-Dwivedi-Resume.pdf" download>Download my resume (PDF)</a></p>
           </div>
         </section>
         {shown.map((chapter) => <Chapter key={chapter.id} chapter={chapter} />)}
@@ -156,6 +157,7 @@ function App() {
             <h2>The next chapter could be with you</h2>
             <p>I’m looking for a full-time role in software, data or AI alongside my M.Tech. If you’re hiring, I’d like to hear about it.</p>
             <p><a className="mail" href={`mailto:${person.email}`}>{person.email}</a></p>
+            <p><a className="resume" href="/Sankul-Dwivedi-Resume.pdf" download>Download my resume (PDF)</a></p>
             <p className="links">
               <a href={person.linkedin}>LinkedIn</a>
               <a href={person.github}>GitHub</a>
