@@ -23,6 +23,7 @@ function Chapter({ chapter }) {
         {chapter.body.map((line) => <p key={line}>{line}</p>)}
         {chapter.jobs?.map((job) => (
           <article className="job" key={job.place}>
+            {job.group && <p className="group">{job.group}</p>}
             <h3>{job.place}</h3>
             <p className="role">{[job.role, job.when].filter(Boolean).join(', ')}</p>
             <p>{job.did}</p>

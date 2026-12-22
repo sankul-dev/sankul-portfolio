@@ -47,6 +47,7 @@ p { margin: 0 0 1.1rem; max-width: 34rem; text-wrap: pretty; }
 .job, .project { margin-top: 2.5rem; }
 .job p, .project p { margin-bottom: 0.4rem; }
 .role { color: var(--accent); font-weight: 600; transition: color 0.6s; }
+.job .group { margin-bottom: 1rem; padding-bottom: 0.4rem; border-bottom: 2px solid currentColor; font-weight: 600; }
 .links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; font-weight: 600; }
 .mail { font: 700 clamp(1.2rem, 2.3vw, 2rem) 'Funnel Display Variable', sans-serif; overflow-wrap: anywhere; }
 .missing { margin-top: 2rem; padding: 0.8rem 1rem; border: 2px dashed currentColor; font-size: 1rem; }

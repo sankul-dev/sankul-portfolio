@@ -5,9 +5,9 @@
 
 export const person = {
   name: 'Sankul Dwivedi',
-  email: 'sankuldwivedi08@gmail.com',
+  email: 'sankul.m.tech.2028@gmail.com',
   github: 'https://github.com/sankul-dev',
-  linkedin: 'https://www.linkedin.com/in/sankul-dwivedi/',
+  linkedin: 'https://www.linkedin.com/in/sankul2028',
 };
 
 export const hero = {
@@ -21,14 +21,14 @@ export const chapters = [
     nav: 'School',
     title: 'I was the kid who put a hand up for everything',
     body: [
-      'I started school in Uttar Pradesh, on the ICSE board. After third standard I moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
+      'I started school in Lucknow, Uttar Pradesh, on the ICSE board. After third standard I moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
       'I was class monitor and prefect at the same time, so I often wore two badges at once. From eighth to tenth I led the assembly for the whole school, from first standard to tenth. I gave speeches on that stage too.',
     ],
     jobs: [
       {
         place: 'Captain, basketball and football',
         role: 'National-level basketball from ninth standard',
-        did: 'Third place in both sports at the school olympics, third in netball at zonals, and matches at district and CBSE cluster level.',
+        did: 'Third place in both sports at the Sakal Schoolympics, third in netball at zonals, and matches at district and CBSE cluster level.',
       },
     ],
   },
@@ -66,11 +66,13 @@ export const chapters = [
     body: ['I started with two internships while I was still at college. My first full job put me between the technology and the people trying to learn it.'],
     jobs: [
       {
+        group: 'Job',
         place: 'PHN Technology',
-        role: 'May 2025 to August 2026',
+        role: 'June 2025 to August 2026',
         did: 'Put together courses for people in tech who wanted to upskill, and advised them on what to learn. I also worked on dashboards and the learning portal, and picked up SQL.',
       },
       {
+        group: 'Internships',
         place: 'Ovaa Technologies',
         role: 'Frontend Development Intern',
         when: 'March to May 2024',
