@@ -21,8 +21,8 @@ export const chapters = [
     nav: 'School',
     title: 'I was the kid who put a hand up for everything',
     body: [
-      'I started school in Uttar Pradesh, on the ICSE board. After third standard we moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
-      'I was class monitor and prefect at the same time, so I often wore two badges at once. From eighth to tenth I led the assembly for the whole school, from first standard to tenth. That is where I learned to talk to a room.',
+      'I started school in Uttar Pradesh, on the ICSE board. After third standard I moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
+      'I was class monitor and prefect at the same time, so I often wore two badges at once. From eighth to tenth I led the assembly for the whole school, from first standard to tenth. I gave speeches on that stage too.',
     ],
     jobs: [
       {
@@ -39,13 +39,13 @@ export const chapters = [
     body: [
       'I did my B.E. in Computer Science and Engineering at Indira College of Engineering and Management, Pune, under SPPU.',
       'Our classroom was on the fourth floor. The table tennis tables were at the bottom, there were only two, and there was no lift. You could walk all the way down just to find them taken. So in second year we built an Android app that told you whether a table was free.',
-      'Then I asked why it should stop at table tennis. By final year the idea had become Catch Your Table, a booking platform for sports venues.',
+      'Then we asked why it should stop at table tennis. Seeing what Playo does made me more curious, and by final year the idea had become Catch Your Table, a booking platform for sports venues.',
     ],
     jobs: [
       {
         place: 'General Secretary',
         role: 'Final year, all departments',
-        did: 'Headed the student council for the whole college, from computer to mechanical to civil. Before that I was debate coordinator in third year and president of FESA, the first-year association.',
+        did: 'Headed the student council for the whole college, from computer to mechanical to civil. Before that I was debate coordinator in third year and president of FESA, the first-year association. I was also university basketball captain from 2021 to 2024.',
       },
       {
         place: 'Also along the way',
@@ -85,7 +85,7 @@ export const chapters = [
     nav: 'M.Tech',
     title: 'Why I went back for AI and Data Science',
     body: [
-      'I left my job because I wanted to go deeper. I had the computer science degree. What I wanted next was to build things that are meaningful, with knowledge that is moving forward, and that pointed to AI and Data Science.',
+      'I left PHN in August 2026 and went back to study. I already had the computer science degree. What I wanted next was to build things that are meaningful, with knowledge that is moving forward, and that pointed to AI and Data Science.',
       'I’m now in the two-year, full-time M.Tech at G H Raisoni International Skill Tech University, Pune. Alongside it I’m working through 11 courses with Tutedude, and SQL is already done.',
       'My first semester produced two projects. CellSort AI, for Advances in AI, was guided by Dr Priyanka Singh and grades used battery cells. The other, for Prompt Engineering, reads a product review and tells you whether it is positive or negative.',
       'What CellSort taught me is that a model is only as good as how closely its training data matches the real world.',
