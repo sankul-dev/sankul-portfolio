@@ -45,7 +45,12 @@ export const chapters = [
       {
         place: 'General Secretary',
         role: 'Final year, all departments',
-        did: 'Headed the student council for the whole college, from computer to mechanical to civil. Before that I was debate coordinator in third year and president of FESA, the first-year association. I was also university basketball captain from 2021 to 2024.',
+        did: 'Headed the student council for the whole college, from computer to mechanical to civil. Before that I was debate coordinator in third year and president of FESA, the first-year association.',
+      },
+      {
+        place: 'Basketball captain',
+        role: 'First year to fourth year',
+        did: 'Led the college team to wins three years in a row against other departments, and played in SPPU inter-university competitions.',
       },
       {
         place: 'Also along the way',
