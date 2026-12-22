@@ -1,6 +1,6 @@
 # Sankul Dwivedi: portfolio
 
-My story from school to an M.Tech in AI and Data Science, told by one set of dots that rearranges itself for every chapter.
+My projects, work and studies, told by one set of dots that rearranges itself for every chapter.
 
 ```bash
 npm install

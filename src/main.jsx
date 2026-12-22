@@ -9,7 +9,7 @@ import { gradeCell } from './grade.js';
 
 const draft = import.meta.env.DEV || new URLSearchParams(location.search).has('draft');
 const shown = chapters.filter((chapter) => draft || chapter.body.length);
-const nav = [...shown.map(({ id, nav }) => [id, nav]), ['projects', 'Projects'], ['contact', 'Contact']];
+const nav = [['projects', 'Projects'], ...shown.map(({ id, nav }) => [id, nav]), ['contact', 'Contact']];
 
 function Missing({ children }) {
   return draft && children ? <p className="missing">Draft note, not public. Still needed: {children}.</p> : null;
@@ -118,6 +118,12 @@ function App() {
     };
   }, [state]);
 
+  useEffect(() => {
+    const menu = document.querySelector('nav');
+    const link = menu.querySelector('[aria-current]');
+    menu.scrollTo({ left: link ? link.offsetLeft - (menu.clientWidth - link.offsetWidth) / 2 : 0 });
+  }, [active]);
+
   return (
     <>
       <canvas ref={canvas} aria-hidden="true" />
@@ -137,7 +143,6 @@ function App() {
             <p><a className="resume" href="/Sankul-Dwivedi-Resume.pdf" download>Download my resume (PDF)</a></p>
           </div>
         </section>
-        {shown.map((chapter) => <Chapter key={chapter.id} chapter={chapter} />)}
         <section id="projects" data-chapter="projects">
           <div className="text">
             <h2>Things I’ve built</h2>
@@ -152,6 +157,7 @@ function App() {
             ))}
           </div>
         </section>
+        {shown.map((chapter) => <Chapter key={chapter.id} chapter={chapter} />)}
         <section id="contact" data-chapter="contact">
           <div className="text">
             <h2>The next chapter could be with you</h2>

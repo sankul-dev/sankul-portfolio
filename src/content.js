@@ -12,24 +12,46 @@ export const person = {
 
 export const hero = {
   title: 'I’m Sankul Dwivedi. I build software that turns readings into decisions.',
-  body: 'I’m studying for an M.Tech in AI and Data Science in Pune. This is how I got here, told with one set of dots that keeps rearranging itself.',
+  body: 'I’ve published an AI model that is right on 95% of its test reviews, turned a college idea into a sports booking platform, and guided around 1,000 learners. I’m now doing my M.Tech in AI and Data Science in Pune, and I’m ready for a full-time role.',
 };
 
 export const chapters = [
   {
-    id: 'school',
-    nav: 'School',
-    title: 'I was the kid who put a hand up for everything',
-    body: [
-      'I started school in Lucknow, Uttar Pradesh, on the ICSE board. After third standard I moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
-      'I was class monitor and prefect at the same time, so I often wore two badges at once. From eighth to tenth I led the assembly for the whole school, from first standard to tenth. I gave speeches on that stage too.',
-    ],
+    id: 'work',
+    nav: 'Work',
+    title: 'I’ve worked with code, data and people',
+    body: ['I started with two internships while I was still at college. My first full-time job put me between technology and the people trying to learn it.'],
     jobs: [
       {
-        place: 'Captain, basketball and football',
-        role: 'National-level basketball from ninth standard',
-        did: 'Third place in both sports at the Sakal Schoolympics, third in netball at zonals, and matches at district and CBSE cluster level.',
+        group: 'Job',
+        place: 'PHN Technology',
+        role: 'June 2025 to August 2026',
+        did: 'Guided around 1,000 learners on what to learn next, and put together three courses for people upskilling in tech. I worked on dashboards and the learning portal too, and built up my own SQL along the way.',
       },
+      {
+        group: 'Internships',
+        place: 'Ovaa Technologies',
+        role: 'Frontend Development Intern',
+        when: 'March to May 2024',
+        did: 'Built the React front end of a website for a breeders association.',
+      },
+      {
+        place: 'SKF India',
+        role: 'Data Analyst Intern',
+        when: 'January to March 2024',
+        did: 'Built dashboards in Power BI and Grafana, and worked on a website for the quality management system.',
+      },
+    ],
+  },
+  {
+    id: 'mtech',
+    nav: 'M.Tech',
+    title: 'Why I went back for AI and Data Science',
+    body: [
+      'At PHN I was helping other people grow in tech, and I wanted to go further in it myself. I already had the computer science degree. AI and Data Science is where I can build things that matter and keep learning as the field moves.',
+      'I’m now in the two-year, full-time M.Tech at G H Raisoni International Skill Tech University, Pune. Alongside it I’m working through 11 courses with Tutedude, and SQL is already done.',
+      'My first semester produced two projects. CellSort AI, for Advances in AI, was guided by Dr Priyanka Singh and grades used battery cells. The other, for Prompt Engineering, reads a product review and tells you whether it is positive or negative.',
+      'What CellSort taught me is that a model is only as good as how closely its training data matches the real world.',
     ],
   },
   {
@@ -60,42 +82,19 @@ export const chapters = [
     ],
   },
   {
-    id: 'work',
-    nav: 'Work',
-    title: 'I’ve worked with code, data and people',
-    body: ['I started with two internships while I was still at college. My first full job put me between the technology and the people trying to learn it.'],
+    id: 'school',
+    nav: 'School',
+    title: 'It started at school, with my hand always up',
+    body: [
+      'I started school in Lucknow, Uttar Pradesh, on the ICSE board. After third standard I moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
+      'I was class monitor and prefect at the same time, so I often wore two badges at once. From eighth to tenth I led the assembly for the whole school, from first standard to tenth. I gave speeches on that stage too.',
+    ],
     jobs: [
       {
-        group: 'Job',
-        place: 'PHN Technology',
-        role: 'June 2025 to August 2026',
-        did: 'Put together courses for people in tech who wanted to upskill, and advised them on what to learn. I also worked on dashboards and the learning portal, and picked up SQL.',
+        place: 'Captain, basketball and football',
+        role: 'National-level basketball from ninth standard',
+        did: 'Third place in both sports at the Sakal Schoolympics, third in netball at zonals, and matches at district and CBSE cluster level.',
       },
-      {
-        group: 'Internships',
-        place: 'Ovaa Technologies',
-        role: 'Frontend Development Intern',
-        when: 'March to May 2024',
-        did: 'Built the React front end of a website for a breeders association.',
-      },
-      {
-        place: 'SKF India',
-        role: 'Data Analyst Intern',
-        when: 'January to March 2024',
-        did: 'Built dashboards in Power BI and Grafana, and worked on a website for the quality management system.',
-      },
-    ],
-    missing: 'the battery recycling work, and one result you are proud of from each job',
-  },
-  {
-    id: 'mtech',
-    nav: 'M.Tech',
-    title: 'Why I went back for AI and Data Science',
-    body: [
-      'I left PHN in August 2026 and went back to study. I already had the computer science degree. What I wanted next was to build things that are meaningful, with knowledge that is moving forward, and that pointed to AI and Data Science.',
-      'I’m now in the two-year, full-time M.Tech at G H Raisoni International Skill Tech University, Pune. Alongside it I’m working through 11 courses with Tutedude, and SQL is already done.',
-      'My first semester produced two projects. CellSort AI, for Advances in AI, was guided by Dr Priyanka Singh and grades used battery cells. The other, for Prompt Engineering, reads a product review and tells you whether it is positive or negative.',
-      'What CellSort taught me is that a model is only as good as how closely its training data matches the real world.',
     ],
   },
 ];
