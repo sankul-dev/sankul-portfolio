@@ -24,7 +24,7 @@ function Chapter({ chapter }) {
         {chapter.jobs?.map((job) => (
           <article className="job" key={job.place}>
             <h3>{job.place}</h3>
-            <p className="role">{job.role}, {job.when}</p>
+            <p className="role">{[job.role, job.when].filter(Boolean).join(', ')}</p>
             <p>{job.did}</p>
           </article>
         ))}
@@ -153,7 +153,7 @@ function App() {
         <section id="contact" data-chapter="contact">
           <div className="text">
             <h2>The next chapter could be with you</h2>
-            <p>If you’re hiring, or working on something where data meets the physical world, I’d like to hear about it.</p>
+            <p>I’m looking for a full-time role in software, data or AI alongside my M.Tech. If you’re hiring, I’d like to hear about it.</p>
             <p><a className="mail" href={`mailto:${person.email}`}>{person.email}</a></p>
             <p className="links">
               <a href={person.linkedin}>LinkedIn</a>

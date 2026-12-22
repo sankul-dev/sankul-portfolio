@@ -19,27 +19,52 @@ export const chapters = [
   {
     id: 'school',
     nav: 'School',
-    title: 'School came first',
-    body: [],
-    missing: 'school name and town, years, favourite subjects, first computer, a teacher or moment that mattered, sports or awards',
+    title: 'I was the kid who put a hand up for everything',
+    body: [
+      'I started school in Uttar Pradesh, on the ICSE board. After third standard we moved to Pune, where I studied in CBSE schools through to twelfth, choosing physics, chemistry and maths for the last two years.',
+      'I was class monitor and prefect at the same time, so I often wore two badges at once. From eighth to tenth I led the assembly for the whole school, from first standard to tenth. That is where I learned to talk to a room.',
+    ],
+    jobs: [
+      {
+        place: 'Captain, basketball and football',
+        role: 'National-level basketball from ninth standard',
+        did: 'Third place in both sports at the school olympics, third in netball at zonals, and matches at district and CBSE cluster level.',
+      },
+    ],
   },
   {
     id: 'college',
     nav: 'College',
-    title: 'Computer engineering, and learning by building',
+    title: 'Four floors, two tables and one good idea',
     body: [
-      'I did my bachelor’s in computer science and engineering in Pune, and built things alongside it.',
-      'One was a voice assistant in Python, where I worked on speech recognition and responses and presented the project. Another was an Android app that let table tennis players check whether a table was free before walking over.',
-      'I have since taken the same kind of problem much further with Catch Your Table, a full booking platform for sports venues.',
+      'I did my B.E. in Computer Science and Engineering at Indira College of Engineering and Management, Pune, under SPPU.',
+      'Our classroom was on the fourth floor. The table tennis tables were at the bottom, there were only two, and there was no lift. You could walk all the way down just to find them taken. So in second year we built an Android app that told you whether a table was free.',
+      'Then I asked why it should stop at table tennis. By final year the idea had become Catch Your Table, a booking platform for sports venues.',
     ],
-    missing: 'college name, years, final-year project, clubs, results you want shown',
+    jobs: [
+      {
+        place: 'General Secretary',
+        role: 'Final year, all departments',
+        did: 'Headed the student council for the whole college, from computer to mechanical to civil. Before that I was debate coordinator in third year and president of FESA, the first-year association.',
+      },
+      {
+        place: 'Also along the way',
+        role: 'First and second year',
+        did: 'Built a voice assistant that ran on the laptop itself, and completed a full stack development course from PICT.',
+      },
+    ],
   },
   {
     id: 'work',
     nav: 'Work',
-    title: 'Two internships, one after the other',
-    body: ['One was about building an interface people could use. The other was about making a manufacturer’s data easy to read.'],
+    title: 'I’ve worked with code, data and people',
+    body: ['I started with two internships during my final year. My first full job put me between the technology and the people trying to learn it.'],
     jobs: [
+      {
+        place: 'PHN',
+        role: 'More than a year, until August 2026',
+        did: 'Put together courses for people in tech who wanted to upskill, and advised them on what to learn. I also worked on dashboards and the learning portal, and picked up SQL.',
+      },
       {
         place: 'SKF India',
         role: 'Data Analyst Intern',
@@ -53,18 +78,18 @@ export const chapters = [
         did: 'Built the React front end of a website for a breeders association.',
       },
     ],
-    missing: 'everything after March 2024 (including the battery recycling work), and one result you are proud of from each job',
+    missing: 'PHN start month, the battery recycling work, and one result you are proud of from each job',
   },
   {
     id: 'mtech',
     nav: 'M.Tech',
-    title: 'Going back to study AI and Data Science',
+    title: 'Why I went back for AI and Data Science',
     body: [
-      'I’m now doing my M.Tech in AI and Data Science at G H Raisoni International Skill Tech University, Pune.',
-      'In my first semester I took on a problem I had already seen up close on the business side of battery recycling: nobody can quickly tell which used cells still have life in them. That became CellSort AI, my mini project for Advances in AI, guided by Dr Priyanka Singh.',
-      'What it taught me is that a model is only as good as how closely its training data matches the real world.',
+      'I left my job because I wanted to go deeper. I had the computer science degree. What I wanted next was to build things that are meaningful, with knowledge that is moving forward, and that pointed to AI and Data Science.',
+      'I’m now in the two-year, full-time M.Tech at G H Raisoni International Skill Tech University, Pune.',
+      'My first semester produced two projects. CellSort AI, for Advances in AI, was guided by Dr Priyanka Singh and grades used battery cells. The other, for Prompt Engineering, reads a product review and tells you whether it is positive or negative.',
+      'What CellSort taught me is that a model is only as good as how closely its training data matches the real world.',
     ],
-    missing: 'why you chose this subject in your own words, start year, what you want to do after it',
   },
 ];
 
