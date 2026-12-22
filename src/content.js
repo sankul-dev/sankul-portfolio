@@ -107,6 +107,12 @@ export const projects = [
     links: [['Open the site', 'https://catch-your-table.vercel.app'], ['Get the Android app', 'https://github.com/sankul-dev/catch-your-table/releases/tag/app-latest'], ['Read the code', 'https://github.com/sankul-dev/catch-your-table']],
   },
   {
+    name: 'Study Roadmap',
+    what: 'This grew out of guiding learners at PHN. Pick a goal and it gives you a week-by-week plan to become a data analyst, machine learning engineer or generative AI developer, with free sources and a reason for every topic. AI fits the plan to you, and you can tick off progress and plan again.',
+    made: 'Gemini API, Docker, Azure Container Apps',
+    links: [['Make a study plan', 'https://study-roadmap.happygrass-e84a29d7.austriaeast.azurecontainerapps.io']],
+  },
+  {
     name: 'Amazon review sentiment',
     what: 'Reads a product review and says whether it is positive or negative, and was right on 95% of 5,000 test reviews. The DistilBERT model is small enough to run inside your browser, with no server behind it.',
     made: 'Python, DistilBERT, ONNX',
