@@ -1,0 +1,78 @@
+/* Each chapter repaints the whole page, so text and background always change together. */
+:root { --bg: #f6a821; --ink: #1d1238; --accent: #1d1238; color-scheme: light; }
+:root[data-theme='school'] { --bg: #1f4d3f; --ink: #f4f1e4; --accent: #f6c453; color-scheme: dark; }
+:root[data-theme='college'] { --bg: #1f3fae; --ink: #eef2ff; --accent: #ffd166; color-scheme: dark; }
+:root[data-theme='work'] { --bg: #dfe5e8; --ink: #1b2a33; --accent: #9c2f07; }
+:root[data-theme='mtech'] { --bg: #2b1242; --ink: #f7ecff; --accent: #ff9e5e; color-scheme: dark; }
+:root[data-theme='projects'] { --bg: #d3efe0; --ink: #10312a; --accent: #0a5f46; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.125rem/1.6 'Funnel Sans Variable', system-ui, sans-serif;
+  transition: background-color 0.6s, color 0.6s;
+}
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; color: var(--accent); pointer-events: none; transition: color 0.6s; }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+header {
+  position: fixed; z-index: 2; inset: 0 0 auto;
+  display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
+  padding: 0.9rem clamp(1.25rem, 5vw, 5rem);
+  background: var(--bg);
+  transition: background-color 0.6s;
+}
+header a { text-decoration: none; white-space: nowrap; padding-block: 0.4rem; }
+.home { font: 700 1.05rem 'Funnel Display Variable', sans-serif; }
+nav { display: flex; gap: 1.4rem; font-size: 1rem; }
+nav a { border-bottom: 2px solid transparent; }
+nav a:hover, nav a[aria-current] { border-color: currentColor; }
+
+main { position: relative; }
+section { min-height: 125vh; padding: 24vh clamp(1.25rem, 5vw, 5rem); display: flex; align-items: center; scroll-margin-top: -8vh; }
+#hero { min-height: 100vh; padding-block: 6rem; scroll-margin-top: 0; }
+#contact { min-height: 100vh; }
+.text { width: min(50%, 40rem); }
+h1, h2, h3 { font-family: 'Funnel Display Variable', sans-serif; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 4.4vw, 4.4rem); line-height: 1.04; font-weight: 750; letter-spacing: -0.025em; margin-bottom: 1.5rem; }
+h2 { font-size: clamp(2.1rem, 3.9vw, 3.8rem); line-height: 1.06; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 1.75rem; }
+h3 { font-size: 1.6rem; line-height: 1.2; font-weight: 700; }
+p { margin: 0 0 1.1rem; max-width: 34rem; text-wrap: pretty; }
+
+.job, .project { margin-top: 2.5rem; }
+.job p, .project p { margin-bottom: 0.4rem; }
+.role { color: var(--accent); font-weight: 600; transition: color 0.6s; }
+.links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; font-weight: 600; }
+.mail { font: 700 clamp(1.2rem, 2.3vw, 2rem) 'Funnel Display Variable', sans-serif; overflow-wrap: anywhere; }
+.missing { margin-top: 2rem; padding: 0.8rem 1rem; border: 2px dashed currentColor; font-size: 1rem; }
+
+.cellsort { margin-bottom: 4.5rem; }
+.cellsort h3 { font-size: 2rem; margin-bottom: 0.75rem; }
+.bench { display: grid; gap: 1.1rem; max-width: 34rem; margin: 1.75rem 0 1rem; padding: 1.5rem; background: var(--ink); color: var(--bg); border-radius: 1rem; transition: background-color 0.6s, color 0.6s; }
+.slider { display: grid; grid-template-columns: 1fr auto; }
+.slider .value { font-weight: 700; font-variant-numeric: tabular-nums; }
+.slider input { grid-column: 1 / -1; width: 100%; height: 1.75rem; margin: 0; accent-color: #f6a821; }
+.check { display: flex; align-items: center; gap: 0.6rem; }
+.check input { width: 1.25rem; height: 1.25rem; accent-color: #f6a821; }
+.bench :focus-visible { outline-color: #f6a821; }
+.result { margin: 0; min-height: 4.6rem; }
+.result strong { display: block; font: 750 2rem/1.2 'Funnel Display Variable', sans-serif; }
+.note { font-size: 1rem; }
+
+@media (max-width: 859px) {
+  header { flex-wrap: wrap; gap: 0 1rem; padding-block: 0.5rem; }
+  nav { width: calc(100% + 2.5rem); margin-inline: -1.25rem; padding-inline: 1.25rem; overflow-x: auto; gap: 0.85rem; font-size: 0.92rem; scrollbar-width: none; }
+  section, #hero { min-height: 100svh; padding: 54svh 1.25rem 22svh; align-items: flex-start; scroll-margin-top: 0; }
+  #hero { padding-bottom: 5rem; }
+  .text { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, body, canvas, header { transition: none !important; }
+}
